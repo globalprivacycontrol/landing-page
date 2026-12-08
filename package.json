@@ -71,8 +71,8 @@
   "devDependencies": {
     "@babel/eslint-parser": "^7.17.0",
     "babel-eslint": "^10.1.0",
-    "eslint": "^8.10.0",
-    "eslint-config-next": "^12.1.0",
+    "eslint": "^10.16.0",
+    "eslint-config-next": "^16.5.1",
     "eslint-config-prettier": "^8.4.0",
     "prettier": "^2.5.1",
     "prop-types": "^15.8.1"
