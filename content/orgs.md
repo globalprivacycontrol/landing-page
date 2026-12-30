@@ -113,6 +113,10 @@ entries:
     img: /img/participating-logos/nyt.svg
     type: Business
     isFeaturedIndex: 9
+  - name: Nodecode
+    url: https://nodecode.ai/
+    img: /img/participating-logos/nodecode.svg
+    type: Business
   - name: OneTrust
     url: https://www.onetrust.com/solutions/consent-management-platform/
     img: /img/participating-logos/onetrust.svg
