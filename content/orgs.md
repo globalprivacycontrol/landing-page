@@ -38,6 +38,10 @@ entries:
     img: /img/participating-logos/cr.svg
     type: Business
     isFeaturedIndex: 1
+  - name: Cookie Rocks
+    url: https://cookierocks.com/laws/gpc/
+    img: /img/participating-logos/cookierocks.png
+    type: Business
   - name: DataGrail
     url: https://datagrail.io
     img: /img/participating-logos/datagrail.svg
